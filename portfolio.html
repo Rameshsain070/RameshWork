@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio | Ramesh Kumar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="https://cdn.jsdelivr.net/npm/iconify-icon@2.1.0/dist/iconify-icon.min.js"></script>
+</head>
+<body>
+
+<header>
+    <div class="top-bar">
+        <div class="logo">
+            <a class="logo-link" href="main.html" aria-label="Go to home page">
+                <img src="image/logo.png" alt="Logo">
+                <span>Ramesh</span>
+            </a>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="main.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="service.html">Service</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+            </ul>
+        </nav>
+
+        <div class="right">
+            <div class="socials">
+                <a href="https://www.instagram.com/rameshsain070/" aria-label="Instagram" title="Instagram"><iconify-icon icon="simple-icons:instagram"></iconify-icon></a>
+                <a href="https://www.linkedin.com/in/ramesh-sain-614828226/" aria-label="LinkedIn" title="LinkedIn"><iconify-icon icon="simple-icons:linkedin"></iconify-icon></a>
+                <a href="https://github.com/Rameshsain070" aria-label="GitHub" title="GitHub"><iconify-icon icon="simple-icons:github"></iconify-icon></a>
+                <a href="https://www.geeksforgeeks.org/user/ramesh070/" aria-label="GeeksforGeeks" title="GeeksforGeeks"><iconify-icon icon="simple-icons:geeksforgeeks"></iconify-icon></a>
+                <a href="https://leetcode.com/u/rameshsain070/" aria-label="LeetCode" title="LeetCode"><iconify-icon icon="simple-icons:leetcode"></iconify-icon></a>
+                <a href="https://codeforces.com/profile/Ramesh070" aria-label="Codeforces" title="Codeforces"><iconify-icon icon="simple-icons:codeforces"></iconify-icon></a>
+                <a href="https://www.codechef.com/users/ramesh070" aria-label="CodeChef" title="CodeChef"><iconify-icon icon="simple-icons:codechef"></iconify-icon></a>
+            </div>
+            <div class="search">
+                <button type="button" class="search-btn" aria-label="Search website content">
+                    <span class="icon">🔍</span>
+                </button>
+                <input id="site-search" type="text" placeholder="Search website">
+                <span id="search-status" class="search-status" aria-live="polite"></span>
+            </div>
+            <a class="cta" href="myresume.html" aria-label="My resume">My Resume</a>
+            <a class="cta" href="main.html#contact">Contact Me</a>
+        </div>
+    </div>
+</header>
+
+<section class="portfolio-hero">
+    <div class="portfolio-hero-card">
+        <span class="tag">Projects</span>
+        <h1>Project Work</h1>
+        <p>Here are some of my recent projects that showcase my skills in AI, ML, and web development.</p>
+    </div>
+</section>
+
+<section class="portfolio-grid-wrap">
+    <div class="portfolio-grid">
+        <article class="project-3d-card">
+            <div class="project-image-wrap">
+                <img src="image/multihate.png" alt="Multimodal Stacking Ensemble for Hate Speech Detection" />
+            </div>
+            <div class="project-content">
+                <h2>Multimodal Stacking Ensemble for Hate Speech Detection | Python, PyTorch, Transformers</h2>
+                <div class="project-tags">
+                    <span>Multimodal AI</span>
+                    <span>Transformers</span>
+                    <span>PyTorch</span>
+                    <span>LightGBM</span>
+                </div>
+                <ul>
+                    <li>System Design (6-Model Stack): Architected a complex Late Fusion pipeline: Input [Text: mBERT, XLM-R, IndicBERT] and [Audio: Wav2Vec2, WavLM, MMS] logits to LightGBM class.</li>
+                    <li>Engineered a heterogeneous ensemble combining 3 NLP Transformers with 3 speech foundation models, reducing variance and improving F1-score through diverse feature representations.</li>
+                    <li>Implemented meta-learning with LightGBM to dynamically learn optimal weights for all 6 expert models, prioritizing audio when text is ambiguous (and vice-versa).</li>
+                    <li>Developed language-specific pipelines for Malayalam, Tamil, and Telugu, using IndicBERT and MMS to capture low-resource linguistic nuances often missed by generic English models.</li>
+                </ul>
+            </div>
+        </article>
+
+        <article class="project-3d-card">
+            <div class="project-image-wrap">
+                <img src="image/sorting.png" alt="Sorting Algorithm Visualizer project" />
+            </div>
+            <div class="project-content">
+                <h2>Sorting Algorithm Visualizer | JavaScript, HTML, CSS</h2>
+                <div class="project-tags">
+                    <span>JavaScript</span>
+                    <span>Algorithms</span>
+                    <span>Visualization</span>
+                    <span>Responsive UI</span>
+                </div>
+                <ul>
+                    <li>Multiple Algorithms: Implemented 5 sorting algorithms (Bubble, Insertion, Selection, Merge, Quick Sort) with real-time visualization.</li>
+                    <li>Interactive Controls: Added adjustable array size (5-500), variable sorting speed, and performance metrics tracking.</li>
+                    <li>User Interface: Achieved 95 percent user satisfaction with responsive design supporting dark and light themes plus 3 speed modes.</li>
+                    <li>Modern UI: Designed a responsive interface with dark and light mode and clear visual feedback during sorting operations.</li>
+                    <li>Performance Tracking: Real-time display of comparisons, swaps, and execution time for algorithm analysis.</li>
+                </ul>
+            </div>
+        </article>
+
+        <article class="project-3d-card">
+            <div class="project-image-wrap">
+                <img src="image/synapse.png" alt="SynapseAI modular agentic AI platform" />
+            </div>
+            <div class="project-content">
+                <h2>SynapseAI - Modular Agentic AI Platform | Python, FastAPI, LangChain, Docker</h2>
+                <div class="project-tags">
+                    <span>FastAPI</span>
+                    <span>LangChain</span>
+                    <span>RAG</span>
+                    <span>Docker</span>
+                </div>
+                <ul>
+                    <li>Modular AI Platform: Designed a service-oriented GenAI platform integrating conversational LLM APIs, retrieval-augmented generation (RAG), and autonomous agents.</li>
+                    <li>LLM Chat Backend: Built a FastAPI backend to stream real-time GPT responses using Azure OpenAI, deployed via Docker and Azure Container Apps.</li>
+                    <li>Agentic RAG Pipeline: Implemented a document-based Q and A system using LangChain, OpenAI embeddings, and Pinecone for semantic search with conversational memory.</li>
+                    <li>Autonomous Agents: Developed decoupled, event-driven agents using RabbitMQ to handle image interpretation and structured data extraction asynchronously.</li>
+                    <li>Scalable Architecture: Followed containerized and decoupled design principles enabling independent scaling and future integration into a unified AI platform.</li>
+                </ul>
+            </div>
+        </article>
+
+        <article class="project-3d-card">
+            <div class="project-image-wrap">
+                <img src="image/hateIntense.png" alt="Predictive evolution modeling for toxic content intensity" />
+            </div>
+            <div class="project-content">
+                <h2>Predictive Evolution Modeling for Toxic Reply Chains | Transformers, CNN, GNN</h2>
+                <div class="project-tags">
+                    <span>Time Series</span>
+                    <span>Transformers</span>
+                    <span>GNN</span>
+                    <span>RMSE / PCC</span>
+                </div>
+                <ul>
+                    <li>Predictive Evolution Modeling: Developed a proactive forecasting system to predict the intensity and escalation of toxic content in Twitter reply chains by treating conversation threads as multivariate time-series data.</li>
+                    <li>Hybrid Architecture: Architected a multi-scale model combining patch-based transformers for temporal momentum, inception-style CNNs for local pattern extraction, and Graph Neural Networks (GNNs) to encode the structural topology of reply trees.</li>
+                    <li>Soft Cluster Integration: Implemented a Fuzzy C-Means clustering module to inject prior knowledge of conversation trajectories into the model, enabling high-accuracy intensity predictions on a 0.0 to 1.0 scale using historical escalation profiles.</li>
+                    <li>Performance Benchmarking: Evaluated system efficacy using Pearson Correlation Coefficient (PCC) and RMSE to validate the model's ability to accurately track the shape and trend of hate escalation over time.</li>
+                </ul>
+            </div>
+        </article>
+
+        <article class="project-3d-card">
+            <div class="project-image-wrap">
+                <img src="image/codemix.png" alt="Hate Speech Detection in Code-Mixed Hindi and Telugu Tweets" />
+            </div>
+            <div class="project-content">
+                <h2>Hate Speech Detection in Code-Mixed Hindi and Telugu Tweets | Python, Scikit-learn, Transformers</h2>
+                <div class="project-tags">
+                    <span>NLP</span>
+                    <span>Code-Mixed Data</span>
+                    <span>mBERT / IndicBERT</span>
+                    <span>Transfer Learning</span>
+                </div>
+                <ul>
+                    <li>Linguistic Architecture: Developed a robust NLP pipeline to detect offensive content in code-mixed (Hinglish and Telugu-English) social media data, addressing intra-sentential language switching challenges.</li>
+                    <li>Implemented Conversational Context Analysis for Hindi-English tweets, using sequence modeling to identify toxicity trends across full reply threads rather than isolated sentences.</li>
+                    <li>Leveraged transfer learning with pre-trained multilingual models (mBERT and IndicBERT) to extract semantic features from Romanized and native scripts, improving classification accuracy in low-resource settings.</li>
+                    <li>Engineered custom preprocessing pipelines for social media noise, including transliteration normalization, emoji sentiment mapping, and bilingual stop-word removal to improve model generalizability.</li>
+                </ul>
+            </div>
+        </article>
+    </div>
+</section>
+
+
+
+<script src="index.js"></script>
+
+</body>
+</html>

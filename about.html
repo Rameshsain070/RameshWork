@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About | Ramesh Kumar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <script type="module" src="https://cdn.jsdelivr.net/npm/iconify-icon@2.1.0/dist/iconify-icon.min.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="top-bar">
+    <div class="logo">
+      <a class="logo-link" href="main.html" aria-label="Go to home page">
+        <img src="image/logo.png" alt="Logo">
+        <span>Ramesh</span>
+      </a>
+    </div>
+
+    <nav>
+      <ul>
+        <li><a href="main.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="service.html">Service</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+      </ul>
+    </nav>
+
+    <div class="right">
+      <div class="socials">
+        <a href="https://www.instagram.com/rameshsain070/" aria-label="Instagram" title="Instagram"><iconify-icon icon="simple-icons:instagram"></iconify-icon></a>
+        <a href="https://www.linkedin.com/in/ramesh-sain-614828226/" aria-label="LinkedIn" title="LinkedIn"><iconify-icon icon="simple-icons:linkedin"></iconify-icon></a>
+        <a href="https://github.com/Rameshsain070" aria-label="GitHub" title="GitHub"><iconify-icon icon="simple-icons:github"></iconify-icon></a>
+        <a href="https://www.geeksforgeeks.org/user/ramesh070/" aria-label="GeeksforGeeks" title="GeeksforGeeks"><iconify-icon icon="simple-icons:geeksforgeeks"></iconify-icon></a>
+        <a href="https://leetcode.com/u/rameshsain070/" aria-label="LeetCode" title="LeetCode"><iconify-icon icon="simple-icons:leetcode"></iconify-icon></a>
+        <a href="https://codeforces.com/profile/Ramesh070" aria-label="Codeforces" title="Codeforces"><iconify-icon icon="simple-icons:codeforces"></iconify-icon></a>
+        <a href="https://www.codechef.com/users/ramesh070" aria-label="CodeChef" title="CodeChef"><iconify-icon icon="simple-icons:codechef"></iconify-icon></a>
+      </div>
+      <div class="search">
+        <button type="button" class="search-btn" aria-label="Search website content">
+          <span class="icon">🔍</span>
+        </button>
+        <input id="site-search" type="text" placeholder="Search website">
+        <span id="search-status" class="search-status" aria-live="polite"></span>
+      </div>
+      <a class="cta" href="myresume.html" aria-label="My resume">My Resume</a>
+      <a class="cta" href="main.html#contact">Contact Me</a>
+    </div>
+  </div>
+</header>
+
+<section class="about" style="margin-top:40px;">
+  <div class="about-card">
+    <span class="tag">About</span>
+    <h2>About Me</h2>
+    <p>
+      I am Ramesh Kumar, an integrated B.Tech + M.Tech in Computer Science student at NIT Hamirpur with a strong interest in Artificial Intelligence, Machine Learning, and Deep Learning systems. I enjoy building intelligent systems that combine research-level ideas with practical engineering.
+
+My recent work focuses on multimodal hate speech detection in Dravidian languages (Malayalam, Tamil, Telugu) using a combination of text and audio models. In this project, I designed a pipeline that integrates transformer-based language models such as XLM-RoBERTa, IndicBERT, and mBERT with audio representations from models like Wav2Vec2, followed by cross-attention fusion and stacking using LightGBM for improved prediction performance. This work involves dataset preprocessing, model training, multimodal fusion, and optimization for GPU environments.
+
+Along with research, I have a strong foundation in Data Structures, Algorithms, and problem solving, and I actively practice coding to strengthen my algorithmic thinking and system design skills. I enjoy solving challenging problems involving arrays, strings, trees, hash tables, recursion, and algorithm optimization.
+
+I am also interested in building AI-powered applications and full-stack intelligent systems, where machine learning models interact with real-world applications such as voice assistants and intelligent interfaces.
+
+Technically, I work with tools and technologies including Python, C++, PyTorch, Hugging Face Transformers, Deep Learning frameworks, and modern AI development workflows. I enjoy learning new technologies and continuously improving my skills in AI research, model engineering, and scalable ML systems.
+
+My goal is to contribute to impactful AI systems by combining strong fundamentals, research-driven approaches, and practical software engineering.
+    </p>
+
+    <div class="about-points">
+      <div class="about-point">
+        <span class="label">Name</span>
+        <span class="value">Ramesh Kumar</span>
+      </div>
+      <div class="about-point">
+        <span class="label">Primary Focus</span>
+        <span class="value">C, C++, Python, DSA, Web Development, AI/ML</span>
+      </div>
+      <div class="about-point">
+        <span class="label">Strength</span>
+        <span class="value">DSA and Problem Solving</span>
+      </div>
+      <div class="about-point">
+        <span class="label">Coding Platforms</span>
+        <span class="value">LeetCode, Codeforces, CodeChef, GitHub</span>
+      </div>
+      <div class="about-point">
+        <span class="label">Mobile</span>
+        <span class="value">7852047460</span>
+      </div>
+      <div class="about-point">
+        <span class="label">Email</span>
+        <span class="value">sain.ramesh070@gmail.com</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script src="index.js"></script>
+
+</body>
+</html>

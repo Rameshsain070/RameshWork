@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ramesh Kumar Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <script type="module" src="https://cdn.jsdelivr.net/npm/iconify-icon@2.1.0/dist/iconify-icon.min.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="top-bar">
+    <div class="logo">
+      <a class="logo-link" href="main.html" aria-label="Go to home page">
+        <img src="image/logo.png" alt="Logo">
+        <span>Ramesh</span>
+      </a>
+    </div>
+
+    <nav>
+      <ul>
+        <li><a href="main.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="service.html">Service</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+      </ul>
+    </nav>
+
+    <div class="right">
+      <div class="socials">
+        <a href="https://www.instagram.com/rameshsain070/" aria-label="Instagram" title="Instagram"><iconify-icon icon="simple-icons:instagram"></iconify-icon></a>
+        <a href="https://www.linkedin.com/in/ramesh-sain-614828226/" aria-label="LinkedIn" title="LinkedIn"><iconify-icon icon="simple-icons:linkedin"></iconify-icon></a>
+        <a href="https://github.com/Rameshsain070" aria-label="GitHub" title="GitHub"><iconify-icon icon="simple-icons:github"></iconify-icon></a>
+        <a href="https://www.geeksforgeeks.org/user/ramesh070/" aria-label="GeeksforGeeks" title="GeeksforGeeks"><iconify-icon icon="simple-icons:geeksforgeeks"></iconify-icon></a>
+        <a href="https://leetcode.com/u/rameshsain070/" aria-label="LeetCode" title="LeetCode"><iconify-icon icon="simple-icons:leetcode"></iconify-icon></a>
+        <a href="https://codeforces.com/profile/Ramesh070" aria-label="Codeforces" title="Codeforces"><iconify-icon icon="simple-icons:codeforces"></iconify-icon></a>
+        <a href="https://www.codechef.com/users/ramesh070" aria-label="CodeChef" title="CodeChef"><iconify-icon icon="simple-icons:codechef"></iconify-icon></a>
+      </div>
+      <div class="search">
+        <button type="button" class="search-btn" aria-label="Search website content">
+          <span class="icon">🔍</span>
+        </button>
+        <input id="site-search" type="text" placeholder="Search">
+        <span id="search-status" class="search-status" aria-live="polite"></span>
+      </div>
+      <a class="cta" href="myresume.html" aria-label="My resume">My Resume</a>
+      <a class="cta" href="#contact">Contact Me</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <span class="tag">DSA / AI / ML / Development</span>
+    <h1><span class="accent">Build Bold.</span> Learn Fast.<br>Ship Real Solutions.</h1>
+    <p class="subtitle">I turn ideas into practical AI and web products with clean architecture, high performance, and user-first design.</p>
+    <div class="hero-highlights">
+      <span>400+ DSA Problems Solved</span>
+      <span>AI and ML Projects</span>
+      <span>Responsive Web Builds</span>
+    </div>
+    <div class="buttons">
+      <a class="btn primary" href="service.html#service-contact">Getting Started ▸</a>
+      <a class="btn secondary" href="#contact">Contact Me</a>
+    </div>
+  </div>
+  <div class="hero-image">
+    <div class="hero-glow"></div>
+    <div class="hero-stat-card top">
+      <strong>6-Model Stack</strong>
+      <span>Multimodal AI Pipeline</span>
+    </div>
+    <div class="hero-stat-card bottom">
+      <strong>95%+ UX Satisfaction</strong>
+      <span>Interactive Web Visuals</span>
+    </div>
+    <img src="image/photo.jpg" alt="Hero portrait">
+  </div>
+</section>
+
+<section id="about" class="about">
+  <div class="about-card">
+    <span class="tag">About</span>
+    <h2>About Me</h2>
+    <p>I am Ramesh Kumar, an integrated B.Tech + M.Tech in Computer Science student at NIT Hamirpur with a strong interest in Artificial Intelligence, Machine Learning, and Deep Learning systems. I enjoy building intelligent systems that combine research-level ideas with practical engineering.</p>
+    <ul>
+      <li>Solve 400+ problems on LeetCode, Codeforces, and CodeChef</li>
+      <li>Passionate about AI/ML and web development</li>
+      <li>Strong problem-solving skills</li>
+      <li>Experienced in building practical web projects</li>
+      <li>Committed to continuous learning and professional growth</li>
+      
+    </ul>
+    <div class="about-points">
+      <div class="about-point">
+        <span class="label">Primary Focus</span>
+        <span class="value">AI/ML and Web Development</span>
+      </div>
+      <div class="about-point">
+        <span class="label">Strength</span>
+        <span class="value">DSA and Problem Solving</span>
+      </div>
+      <div class="about-point">
+        <span class="label">Coding Platforms</span>
+        <span class="value">LeetCode, Codeforces, CodeChef, GitHub</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="contact-card">
+    <span class="tag">Contact</span>
+    <h2>Let us connect</h2>
+    <p>You can reach me directly using the details below.</p>
+    <div class="contact-items">
+      <a class="contact-item" href="tel:7852047460" aria-label="Call mobile number 7852047460">
+        <span class="label">Mobile,Whatsapp</span>
+        <span class="value">7852047460</span>
+      </a>
+      <a class="contact-item" href="mailto:sain.ramesh070@gmail.com" aria-label="Send email to sain.ramesh@gmail.com">
+        <span class="label">Email</span>
+        <span class="value">sain.ramesh070@gmail.com</span>
+      </a>
+    </div>
+  </div>
+</section>
+<script src="index.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Services | Ramesh Kumar</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="styles.css" />
+	<script type="module" src="https://cdn.jsdelivr.net/npm/iconify-icon@2.1.0/dist/iconify-icon.min.js"></script>
+</head>
+<body>
+
+<header>
+	<div class="top-bar">
+		<div class="logo">
+			<a class="logo-link" href="main.html" aria-label="Go to home page">
+				<img src="image/logo.png" alt="Logo">
+				<span>Ramesh</span>
+			</a>
+		</div>
+
+		<nav>
+			<ul>
+				<li><a href="main.html">Home</a></li>
+				<li><a href="about.html">About</a></li>
+				<li><a href="service.html">Service</a></li>
+				<li><a href="portfolio.html">Portfolio</a></li>
+			</ul>
+		</nav>
+
+		<div class="right">
+			<div class="socials">
+				<a href="https://www.instagram.com/rameshsain070/" aria-label="Instagram" title="Instagram"><iconify-icon icon="simple-icons:instagram"></iconify-icon></a>
+				<a href="https://www.linkedin.com/in/ramesh-sain-614828226/" aria-label="LinkedIn" title="LinkedIn"><iconify-icon icon="simple-icons:linkedin"></iconify-icon></a>
+				<a href="https://github.com/Rameshsain070" aria-label="GitHub" title="GitHub"><iconify-icon icon="simple-icons:github"></iconify-icon></a>
+				<a href="https://www.geeksforgeeks.org/user/ramesh070/" aria-label="GeeksforGeeks" title="GeeksforGeeks"><iconify-icon icon="simple-icons:geeksforgeeks"></iconify-icon></a>
+				<a href="https://leetcode.com/u/rameshsain070/" aria-label="LeetCode" title="LeetCode"><iconify-icon icon="simple-icons:leetcode"></iconify-icon></a>
+				<a href="https://codeforces.com/profile/Ramesh070" aria-label="Codeforces" title="Codeforces"><iconify-icon icon="simple-icons:codeforces"></iconify-icon></a>
+				<a href="https://www.codechef.com/users/ramesh070" aria-label="CodeChef" title="CodeChef"><iconify-icon icon="simple-icons:codechef"></iconify-icon></a>
+			</div>
+			<div class="search">
+				<button type="button" class="search-btn" aria-label="Search website content">
+					<span class="icon">🔍</span>
+				</button>
+				<input id="site-search" type="text" placeholder="Search website">
+				<span id="search-status" class="search-status" aria-live="polite"></span>
+			</div>
+			<a class="cta" href="myresume.html" aria-label="My resume">My Resume</a>
+			<a class="cta" href="main.html#contact">Contact Me</a>
+		</div>
+	</div>
+</header>
+
+<section class="service-hero">
+	<div class="service-hero-content">
+		<span class="tag">Services</span>
+		<h1>AI, ML and Website Solutions</h1>
+		<p>
+			If you need an AI/ML project, any kind of website, or technical help,
+			I can work with you from idea to final delivery.
+		</p>
+		<a class="btn primary" href="#service-contact">Start Your Project</a>
+	</div>
+</section>
+
+<section class="services-grid-wrap">
+	<div class="services-grid">
+		<article class="service-card">
+			<h2>AI and ML Projects</h2>
+			<p>Model development, prediction systems, and practical ML solutions for real-world use cases.</p>
+			<ul>
+				<li>Data preprocessing and model training</li>
+				<li>Classification and regression pipelines</li>
+				<li>Deployment-ready project structure</li>
+			</ul>
+		</article>
+
+		<article class="service-card">
+			<h2>Website Development</h2>
+			<p>Modern, responsive websites with clean UI and smooth user experience.</p>
+			<ul>
+				<li>Portfolio, business, and personal websites</li>
+				<li>Fast and mobile-friendly layouts</li>
+				<li>SEO-friendly basic structure</li>
+			</ul>
+		</article>
+
+		<article class="service-card">
+			<h2>Technical Help and Mentoring</h2>
+			<p>Hands-on support for code issues, learning paths, and project guidance.</p>
+			<ul>
+				<li>Debugging and code improvements</li>
+				<li>Project architecture guidance</li>
+				<li>Interview and DSA preparation support</li>
+			</ul>
+		</article>
+	</div>
+</section>
+
+<section id="service-contact" class="service-contact">
+	<div class="service-contact-card">
+		<span class="tag">Contact Me</span>
+		<h2>Send Project Details Directly </h2>
+		<p>Fill this form and click submit.</p>
+
+		<form id="service-form" class="service-form" action="https://formsubmit.co/sain.ramesh070@gmail.com" method="POST">
+			<input type="hidden" name="_subject" value="New Service Inquiry from Portfolio" />
+			<input type="hidden" name="_captcha" value="false" />
+			<input type="hidden" name="_template" value="table" />
+			<input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
+			<div class="form-row">
+				<label for="client-name">Your Name</label>
+				<input id="client-name" name="clientName" type="text" required />
+			</div>
+
+			<div class="form-row">
+				<label for="client-email">Your Email</label>
+				<input id="client-email" name="clientEmail" type="email" required />
+			</div>
+
+            <div class="form-row">
+				<label for="client-mobile">Your Mobile Number</label>
+				<input id="client-mobile" name="clientMobile" type="tel" required />
+			</div>
+
+			<div class="form-row">
+				<label for="service-type">Service Needed</label>
+				<select id="service-type" name="serviceType" required>
+					<option value="" selected disabled>Select a service</option>
+					<option value="AI/ML Project">AI/ML Project</option>
+					<option value="Website Development">Website Development</option>
+					<option value="Technical Help">Technical Help</option>
+					<option value="Other">Other</option>
+				</select>
+			</div>
+
+			<div class="form-row full">
+				<label for="project-message">Project Requirement</label>
+				<textarea id="project-message" name="projectMessage" rows="5" required placeholder="Describe what you need, timeline, and budget if possible."></textarea>
+			</div>
+
+			<button type="submit" class="btn primary">Submit</button>
+			<p class="form-note">You can also reach me directly at: <a href="mailto:sain.ramesh070@gmail.com">sain.ramesh070@gmail.com</a></p>
+		</form>
+
+		<div id="form-success" class="form-success is-hidden" role="status" aria-live="polite">
+			<h3>Thank you for your submission.</h3>
+			<p>Your request was sent successfully. I will contact you soon.</p>
+			<a class="btn primary" href="main.html">Go Back To Main Page</a>
+		</div>
+
+		<p id="form-error" class="form-error is-hidden" role="alert">Submission failed. Please try again or email me directly at sain.ramesh070@gmail.com.</p>
+	</div>
+</section>
+
+<script src="index.js"></script>
+
+<script>
+	(function () {
+		var form = document.getElementById("service-form");
+		var successBox = document.getElementById("form-success");
+		var errorBox = document.getElementById("form-error");
+
+		if (!form || !successBox || !errorBox) {
+			return;
+		}
+
+		form.addEventListener("submit", async function (event) {
+			event.preventDefault();
+			errorBox.classList.add("is-hidden");
+
+			try {
+				var formData = new FormData(form);
+				var response = await fetch("https://formsubmit.co/ajax/sain.ramesh070@gmail.com", {
+					method: "POST",
+					body: formData,
+					headers: { Accept: "application/json" }
+				});
+
+				if (!response.ok) {
+					throw new Error("Submission failed");
+				}
+
+				form.reset();
+				form.classList.add("is-hidden");
+				successBox.classList.remove("is-hidden");
+				successBox.scrollIntoView({ behavior: "smooth", block: "center" });
+			} catch (error) {
+				errorBox.classList.remove("is-hidden");
+			}
+		});
+	})();
+</script>
+
+</body>
+</html>
